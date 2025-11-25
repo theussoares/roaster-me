@@ -136,7 +136,7 @@
             class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden relative shadow-2xl shadow-neutral-950"
           >
             <div
-              class="bg-neutral-950 p-4 border-b border-neutral-800 flex justify-between items-center"
+              class="bg-neutral-950 p-4 border-b border-neutral-800 flex flex-col md:flex-row justify-between items-center"
             >
               <div class="flex items-center gap-3">
                 <div
